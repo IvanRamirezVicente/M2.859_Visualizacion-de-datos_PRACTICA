@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+data/renta/raw/
+data/vivienda/raw/
+data/macro/raw/
+data/renta/gold/
+data/vivienda/gold/
+data/macro/gold/
+.venv/
+__pycache__/
+.vscode/
